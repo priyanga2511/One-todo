@@ -1,0 +1,67 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width,initial-scale=1">
+	<title>Simple HTML Project</title>
+	<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+	<header class="site-header">
+		<div class="container header-inner">
+			<h1 class="logo">My Project</h1>
+			<nav>
+				<button id="theme-toggle" aria-label="Toggle theme">🌙</button>
+			</nav>
+		</div>
+	</header>
+
+	<main class="container">
+		<section class="hero">
+			<h2>Welcome to a simple HTML project</h2>
+			<p>A minimal responsive template with theme toggle and contact form.</p>
+		</section>
+
+		<section class="features">
+			<article>
+				<h3>Fast</h3>
+				<p>Lightweight and simple.</p>
+			</article>
+			<article>
+				<h3>Responsive</h3>
+				<p>Looks good on mobile and desktop.</p>
+			</article>
+			<article>
+				<h3>Accessible</h3>
+				<p>Keyboard-friendly and semantic HTML.</p>
+			</article>
+		</section>
+
+		<section class="contact">
+			<h3>Contact</h3>
+			<form id="contact-form" novalidate>
+				<label for="name">Name</label>
+				<input id="name" name="name" required>
+
+				<label for="email">Email</label>
+				<input id="email" name="email" type="email" required>
+
+				<label for="message">Message</label>
+				<textarea id="message" name="message" rows="4"></textarea>
+
+				<button type="submit">Send</button>
+			</form>
+			<div id="form-status" role="status" aria-live="polite"></div>
+		</section>
+	</main>
+
+	<footer class="site-footer">
+		<div class="container">
+			<p>&copy; 2026 Simple HTML Project</p>
+		</div>
+	</footer>
+
+	<script src="script.js"></script>
+</body>
+</html>

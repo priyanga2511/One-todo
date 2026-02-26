@@ -1,0 +1,120 @@
+:root {
+  --bg: #ffffff;
+  --fg: #111827;
+  --muted: #6b7280;
+  --accent: #2563eb;
+  --card: #f8fafc;
+}
+body {
+  font-family:
+    Inter,
+    system-ui,
+    -apple-system,
+    "Segoe UI",
+    Roboto,
+    "Helvetica Neue",
+    Arial;
+  margin: 0;
+  background: var(--bg);
+  color: var(--fg);
+}
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 1rem;
+}
+.site-header {
+  border-bottom: 1px solid #e6edf3;
+  background: var(--card);
+}
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.logo {
+  font-size: 1.125rem;
+  margin: 0;
+  padding: 0.75rem 0;
+}
+#theme-toggle {
+  background: transparent;
+  border: 0;
+  font-size: 1.125rem;
+  cursor: pointer;
+  padding: 0.5rem;
+}
+.hero {
+  padding: 2rem 0;
+  text-align: center;
+}
+.hero h2 {
+  margin: 0 0 0.5rem;
+  font-size: 1.75rem;
+}
+.features {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 1rem;
+  padding: 1rem 0;
+}
+.features article {
+  background: var(--card);
+  padding: 1rem;
+  border-radius: 8px;
+}
+.contact {
+  padding: 1rem 0;
+}
+form {
+  display: grid;
+  gap: 0.5rem;
+  max-width: 480px;
+}
+label {
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+input,
+textarea {
+  padding: 0.5rem;
+  border: 1px solid #e6edf3;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+button[type="submit"] {
+  background: var(--accent);
+  color: white;
+  border: 0;
+  padding: 0.6rem 0.9rem;
+  border-radius: 6px;
+  cursor: pointer;
+}
+#form-status {
+  margin-top: 0.5rem;
+  color: var(--muted);
+}
+.site-footer {
+  border-top: 1px solid #e6edf3;
+  padding: 1rem 0;
+  margin-top: 2rem;
+  text-align: center;
+  color: var(--muted);
+}
+
+/* Dark theme */
+body.dark {
+  --bg: #0b1220;
+  --fg: #e6eef8;
+  --muted: #9aa7bd;
+  --card: #071028;
+}
+
+@media (max-width: 600px) {
+  .hero h2 {
+    font-size: 1.25rem;
+  }
+  .container {
+    padding: 0.75rem;
+  }
+}
