@@ -118,3 +118,8 @@ body.dark {
     padding: 0.75rem;
   }
 }
+
+.completed {
+  text-decoration: line-through;
+  opacity: 0.6;
+}

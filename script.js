@@ -28,3 +28,9 @@ form.addEventListener('submit', (e)=>{
     form.reset();
   }, 800);
 });
+
+document.querySelectorAll(".todo-item").forEach(item => {
+  item.addEventListener("click", function () {
+    this.classList.toggle("completed");
+  });
+});
